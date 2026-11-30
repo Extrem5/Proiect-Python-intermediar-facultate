@@ -1,12 +1,12 @@
 # Documentație Temă Python — Stoica Dragoș Gabriel (Echipa E69)
 
-##1. Prerequisites & Run (Cerințe și rulare)
+## 1. Prerequisites & Run (Cerințe și rulare)
 
 **Prerequisites:**
 * Este necesar un interpretor Python 3 (ex. Python 3.10+) sau mediul local MSYS2 / MinGW64.
 * Clonarea proiectului de pe GitHub
 Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzile:
-- git clone [https://github.com/Extrem5/Proiect-Python-intermediar-facultate.git](https://github.com/Extrem5/Proiect-Python-intermediar-facultate.git)
+- `git clone https://github.com/Extrem5/Proiect-Python-intermediar-facultate.git`
 - cd Proiect-Python-intermediar-facultate
 - git checkout Stoica.Dragos
 * Crearea, activarea si configurarea mediului virtual(venv)
@@ -28,16 +28,16 @@ Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzil
     `C:\msys64\usr\bin\pacman.exe -S --noconfirm mingw-w64-ucrt-x86_64-python-pandas mingw-w64-ucrt-x86_64-python-matplotlib`
 
 **Run:**
-  *Pentru problema 1: 
+  * Pentru problema 1: 
   `cd Stoica.Dragos\problema1`
   `python employee.py`
-  *Pentru rularea testelor: 
+  * Pentru rularea testelor: 
   `pytest`/`pytest test_employee.py`(ambele comenzi sunt functionale,testele pentru pytest se ruleaza in general exclusiv prin comanda `pytest`)
-  *Pentru problema 2: 
+  * Pentru problema 2: 
   `cd Stoica.Dragos\problema2`
   `python grafice.py` (fisierul data.csv trebuie sa se afle in acelasi director cu grafice.py)
 
-  ##2.Explicatia Rezolvarii
+## 2.Explicatia Rezolvarii
 
 Calculul parametrilor personali pentru **Stoica Dragoș Gabriel**:
 * `X = 13` (numărul de litere din prenumele *Dragoș* + *Gabriel*: 6 + 7) $\Rightarrow$ `X % 6 == 1`
@@ -58,13 +58,13 @@ Calculul parametrilor personali pentru **Stoica Dragoș Gabriel**:
   2. Primele 13 înregistrări (`head(13)`) pentru `Durata`, `Puls`, `Calorii`.
   3. Ultimele 6 înregistrări (`tail(6)`) pentru `Durata` și `Puls`, configurate conform regulii `X % 6 == 1` cu culorile albastru și galben (`color=["blue", "yellow"]`) și marker triunghi în sus (`marker="^"`).
 
-  ##3.Referinte bibliografice
+## 3.Referinte bibliografice
 
-  -Materiale de curs( Curs3_GIT1.pdf,Curs4_GIT2.pdf,clasa Employee,data.csv)
-  -Documentatie Pandas:https://www.w3schools.com/python/pandas/default.asp
-  -Documentatie Inheritance:https://www.w3schools.com/python/python_inheritance.asp
-  -Documentatie Matplotlib:https://www.w3schools.com/python/matplotlib_intro.asp
-  -Documentatie Pytest:https://docs.pytest.org/en/stable/
+  - Materiale de curs( Curs3_GIT1.pdf,Curs4_GIT2.pdf,clasa Employee,data.csv)
+  - Documentatie Pandas: https://www.w3schools.com/python/pandas/default.asp
+  - Documentatie Inheritance: https://www.w3schools.com/python/python_inheritance.asp
+  - Documentatie Matplotlib: https://www.w3schools.com/python/matplotlib_intro.asp
+  - Documentatie Pytest: https://docs.pytest.org/en/stable/
 
 
 
