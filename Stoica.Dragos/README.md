@@ -65,7 +65,7 @@ Calculul parametrilor personali pentru **Stoica Dragoș Gabriel**:
   - Documentatie Inheritance: https://www.w3schools.com/python/python_inheritance.asp
   - Documentatie Matplotlib: https://www.w3schools.com/python/matplotlib_intro.asp
   - Documentatie Pytest: https://docs.pytest.org/en/stable/
-
+  - Intrebari  AI: https://share.gemini.google/9rcjfk0wEYsS
 
 
 
