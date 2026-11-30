@@ -19,7 +19,7 @@ Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzil
 - python -m venv .venv
 - .\.venv\Scripts\Activate.ps1
 - pip install -r Stoica.Dragos/requirements.txt
-
+ (In caz de erori, se poate rula comanda: Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser)
 * Pentru rularea Problemei 2 și a testelor de la Problema 1(in cazul nefolosirii mediului virtual venv), trebuie instalate bibliotecile `pandas`, `matplotlib` și `pytest` folosind comanda:
   `pip install pandas matplotlib pytest` *(ele pot fi instalate și prin managerul de pachete `pacman`)*.
   * Pentru Problema 1 (`pytest`):
