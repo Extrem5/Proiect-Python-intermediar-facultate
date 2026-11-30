@@ -1,6 +1,6 @@
 # Documentație Temă Python — Stoica Dragoș Gabriel (Echipa E69)
 
-## 1. Prerequisites & Run (Cerințe și rulare)
+##1. Prerequisites & Run (Cerințe și rulare)
 
 **Prerequisites:**
 * Este necesar un interpretor Python 3 (ex. Python 3.10+) sau mediul local MSYS2 / MinGW64.
@@ -20,7 +20,7 @@ Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzil
 - .\.venv\Scripts\Activate.ps1
 - pip install -r Stoica.Dragos/requirements.txt
 
-* Pentru rularea Problemei 2 și a testelor de la Problema 1, trebuie instalate bibliotecile `pandas`, `matplotlib` și `pytest` folosind comanda:
+* Pentru rularea Problemei 2 și a testelor de la Problema 1(in cazul nefolosirii mediului virtual venv), trebuie instalate bibliotecile `pandas`, `matplotlib` și `pytest` folosind comanda:
   `pip install pandas matplotlib pytest` *(ele pot fi instalate și prin managerul de pachete `pacman`)*.
   * Pentru Problema 1 (`pytest`):
     `C:\msys64\usr\bin\pacman.exe -S --noconfirm mingw-w64-ucrt-x86_64-python-pytest`
@@ -37,7 +37,7 @@ Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzil
   `cd Stoica.Dragos\problema2`
   `python grafice.py` (fisierul data.csv trebuie sa se afle in acelasi director cu grafice.py)
 
-  ## 2.Explicatia Rezolvarii
+  ##2.Explicatia Rezolvarii
 
 Calculul parametrilor personali pentru **Stoica Dragoș Gabriel**:
 * `X = 13` (numărul de litere din prenumele *Dragoș* + *Gabriel*: 6 + 7) $\Rightarrow$ `X % 6 == 1`
@@ -58,7 +58,7 @@ Calculul parametrilor personali pentru **Stoica Dragoș Gabriel**:
   2. Primele 13 înregistrări (`head(13)`) pentru `Durata`, `Puls`, `Calorii`.
   3. Ultimele 6 înregistrări (`tail(6)`) pentru `Durata` și `Puls`, configurate conform regulii `X % 6 == 1` cu culorile albastru și galben (`color=["blue", "yellow"]`) și marker triunghi în sus (`marker="^"`).
 
-  ## 3.Referinte bibliografice
+  ##3.Referinte bibliografice
 
   -Materiale de curs( Curs3_GIT1.pdf,Curs4_GIT2.pdf,clasa Employee,data.csv)
   -Documentatie Pandas:https://www.w3schools.com/python/pandas/default.asp
