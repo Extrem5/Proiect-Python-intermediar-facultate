@@ -4,6 +4,22 @@
 
 **Prerequisites:**
 * Este necesar un interpretor Python 3 (ex. Python 3.10+) sau mediul local MSYS2 / MinGW64.
+* Clonarea proiectului de pe GitHub
+Deschide un terminal(CMD/Powershell) in folderul proiectului si ruleaza comenzile:
+- git clone [https://github.com/Extrem5/Proiect-Python-intermediar-facultate.git](https://github.com/Extrem5/Proiect-Python-intermediar-facultate.git)
+- cd Proiect-Python-intermediar-facultate
+- git checkout Stoica.Dragos
+* Crearea, activarea si configurarea mediului virtual(venv)
+- In Powershell/CMD trebuie rulate urmatoarele comenzi:
+1 (daca sunt folosite MSYS2/MinGW64)
+- python -m venv --system-site-packages .venv
+- .\.venv\bin\Activate.ps1
+- pip install -r Stoica.Dragos/requirements.txt
+2 (python standard)
+- python -m venv .venv
+- .\.venv\Scripts\Activate.ps1
+- pip install -r Stoica.Dragos/requirements.txt
+
 * Pentru rularea Problemei 2 și a testelor de la Problema 1, trebuie instalate bibliotecile `pandas`, `matplotlib` și `pytest` folosind comanda:
   `pip install pandas matplotlib pytest` *(ele pot fi instalate și prin managerul de pachete `pacman`)*.
   * Pentru Problema 1 (`pytest`):
